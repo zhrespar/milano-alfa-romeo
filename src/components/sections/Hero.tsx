@@ -14,9 +14,9 @@ export function Hero() {
         </p>
 
         <h1 id="hero-baslik" data-lines data-immediate className="font-display text-display-xl leading-[0.98] tracking-tight">
-          <span className="line"><span>İtalyan ruhuna</span></span>
-          <span className="line"><span className="italic text-ivory/90">ustalıkla</span></span>
-          <span className="line"><span>bakıyoruz.</span></span>
+          <span className="line"><span>İtalyan ruhuna</span></span>{" "}
+          <span className="line"><span className="italic text-ivory/90">ustalıkla</span></span>{" "}
+          <span className="line"><span>bakıyoruz.</span></span>{" "}
         </h1>
 
         <div className="mt-10 grid gap-10 md:mt-14 md:grid-cols-12 md:items-end">

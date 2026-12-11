@@ -17,8 +17,8 @@ export function Manifesto() {
         </div>
         <div className="md:col-span-8">
           <h2 id="manifesto-baslik" data-lines className="font-display text-h2 leading-[1.05]">
-            <span className="line"><span>144 metrekarede beş kişiyle başlayan yolculuk,</span></span>
-            <span className="line"><span className="italic text-rosso">bugün 450 metrekarelik bir atölyede sürüyor.</span></span>
+            <span className="line"><span>144 metrekarede beş kişiyle başlayan yolculuk,</span></span>{" "}
+            <span className="line"><span className="italic text-rosso">bugün 450 metrekarelik bir atölyede sürüyor.</span></span>{" "}
           </h2>
           <div className="mt-10 grid gap-6 text-lg leading-relaxed text-stone md:grid-cols-2" data-reveal>
             <p>

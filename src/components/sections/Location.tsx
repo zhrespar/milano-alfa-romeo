@@ -10,8 +10,8 @@ export function Location() {
         <div className="md:col-span-4">
           <SectionLabel index="06" tone="light">İletişim</SectionLabel>
           <h2 id="iletisim-baslik" data-lines className="mt-8 font-display text-h2 leading-[1.05]">
-            <span className="line"><span>Maslak&apos;ta,</span></span>
-            <span className="line"><span className="italic text-rosso">oto sanayinin kalbinde.</span></span>
+            <span className="line"><span>Maslak&apos;ta,</span></span>{" "}
+            <span className="line"><span className="italic text-rosso">oto sanayinin kalbinde.</span></span>{" "}
           </h2>
         </div>
         <div className="grid gap-10 sm:grid-cols-2 md:col-span-8" data-reveal>

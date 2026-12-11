@@ -16,7 +16,7 @@ export function Process() {
             <SectionLabel index="03">Süreç</SectionLabel>
           </div>
           <h2 id="surec-baslik" data-lines className="font-display text-h2 leading-[1.05] md:col-span-8">
-            <span className="line"><span>Servise gelmek zorunda değilsiniz.</span></span>
+            <span className="line"><span>Servise gelmek zorunda değilsiniz.</span></span>{" "}
           </h2>
         </div>
         <ol className="mt-16 grid gap-px bg-silver/15 md:grid-cols-4">

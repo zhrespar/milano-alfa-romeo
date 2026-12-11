@@ -8,8 +8,8 @@ export function Team() {
         <div className="md:col-span-4">
           <SectionLabel index="04" tone="light">Ekip</SectionLabel>
           <h2 id="ekip-baslik" data-lines className="mt-8 font-display text-h2 leading-[1.05]">
-            <span className="line"><span>Aracınızı</span></span>
-            <span className="line"><span className="italic text-rosso">tanıyan insanlar.</span></span>
+            <span className="line"><span>Aracınızı</span></span>{" "}
+            <span className="line"><span className="italic text-rosso">tanıyan insanlar.</span></span>{" "}
           </h2>
         </div>
         <div className="md:col-span-8">

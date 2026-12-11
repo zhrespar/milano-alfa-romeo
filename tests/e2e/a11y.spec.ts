@@ -39,3 +39,9 @@ test("mobile menu opens, closes with Escape", async ({ page, isMobile }) => {
   await page.keyboard.press("Escape");
   await expect(page.locator("#mobil-menu")).toBeHidden();
 });
+
+test("multi-line headings keep word spacing for screen readers", async ({ page }) => {
+  await page.goto("/");
+  const text = (await page.locator("h1").textContent())?.replace(/\s+/g, " ").trim();
+  expect(text).toBe("İtalyan ruhuna ustalıkla bakıyoruz.");
+});

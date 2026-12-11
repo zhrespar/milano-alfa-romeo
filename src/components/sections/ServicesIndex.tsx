@@ -10,8 +10,8 @@ export function ServicesIndex() {
             <SectionLabel index="02">Hizmetler</SectionLabel>
           </div>
           <h2 id="hizmetler-baslik" data-lines className="font-display text-h2 leading-[1.05] md:col-span-8">
-            <span className="line"><span>Bakımdan kaportaya,</span></span>
-            <span className="line"><span className="italic text-ash">tek atölye, tek sorumluluk.</span></span>
+            <span className="line"><span>Bakımdan kaportaya,</span></span>{" "}
+            <span className="line"><span className="italic text-ash">tek atölye, tek sorumluluk.</span></span>{" "}
           </h2>
         </div>
 
