@@ -1,1 +1,31 @@
-from,to,status_code,reason
+from,status_code,to,notes
+/,301,/,
+/?page=ABT,301,/hakkimizda,query-string match required
+/?page=CNT,301,/iletisim,query-string match required
+/?page=CAMP,301,/,/  (no equivalent page; campaigns expired — consider 410 if no campaign page)
+/?page=GLRY,301,/hakkimizda,/hakkimizda (gallery empty)
+/?page=SAT,301,/ikinci-el,"/ikinci-el if built, else /"
+/?page=SVC&id=MEK,301,/hizmetler/periyodik-bakim-mekanik,query-string match required
+/?page=SVC&id=KAP,301,/hizmetler/kaporta-boya,query-string match required
+/?page=SVC&id=SIG,301,/sigorta,"/sigorta if built, else /hizmetler"
+/?page=SVC&id=EKS,301,/hizmetler/ekspertiz,query-string match required
+/?page=SVC&id=LAS,301,/hizmetler/lastik-otel,query-string match required
+/?page=SVC&id=TRA,301,/hizmetler/arac-teslim-alma-transfer,query-string match required
+/?page=SVC&id=CAS,301,/hizmetler/yol-yardim-cekici,query-string match required
+/?page=SVC&id=YOL,301,/hizmetler/yol-yardim-cekici,query-string match required
+/?page=SVC&id=KUA,301,/hizmetler/oto-kuafor-boya-koruma,query-string match required
+/?page=SVC&id=YDK,301,/hizmetler/yedek-parca,query-string match required
+/Home/About,301,/hakkimizda,
+/Home/Contact,301,/iletisim,
+/Home/Campaign,301,/,
+/Home/VehicleDetail,301,/ikinci-el,"/ikinci-el if built, else /"
+/Home/ServiceDetail/MEK,301,/hizmetler/periyodik-bakim-mekanik,
+/Home/ServiceDetail/KAP,301,/hizmetler/kaporta-boya,
+/Home/ServiceDetail/SIG,301,/sigorta,/sigorta or /hizmetler
+/Home/ServiceDetail/EKS,301,/hizmetler/ekspertiz,
+/Home/ServiceDetail/LAS,301,/hizmetler/lastik-otel,
+/Home/ServiceDetail/TRA,301,/hizmetler/arac-teslim-alma-transfer,
+/Home/ServiceDetail/CAS,301,/hizmetler/yol-yardim-cekici,
+/Home/ServiceDetail/YOL,301,/hizmetler/yol-yardim-cekici,
+/Home/ServiceDetail/KUA,301,/hizmetler/oto-kuafor-boya-koruma,
+/Home/ServiceDetail/YDK,301,/hizmetler/yedek-parca,

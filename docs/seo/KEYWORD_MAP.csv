@@ -1,1 +1,14 @@
-page_url,primary_topic,secondary_keywords,intent,status
+page_url,primary_topic,secondary_keywords,intent,status,search_volume,notes
+/,Milano Alfa (brand),Milano Alfa Maslak; Milano Alfa servis; Maslak oto servis,navigational/local,hypothesis,unknown (no data source),validate with Search Console / keyword tool
+/alfa-romeo-bakim-onarim,Alfa Romeo özel servis İstanbul,Alfa Romeo servis Maslak; Alfa Romeo bakım; Giulietta bakım; Giulia servis,commercial/local (conditional),hypothesis,unknown (no data source),validate with Search Console / keyword tool
+/hizmetler/periyodik-bakim-mekanik,periyodik bakım Maslak,araç bakımı Sarıyer; ağır bakım; triger değişimi,commercial,hypothesis,unknown (no data source),validate with Search Console / keyword tool
+/hizmetler/kaporta-boya,kaporta boya Maslak,boyasız göçük düzeltme; tampon onarımı,commercial,hypothesis,unknown (no data source),validate with Search Console / keyword tool
+/hizmetler/ekspertiz,oto ekspertiz Maslak,101 nokta kontrol; ikinci el araç ekspertiz; boya kalınlık ölçümü,commercial/informational,hypothesis,unknown (no data source),validate with Search Console / keyword tool
+/hizmetler/lastik-otel,lastik oteli İstanbul,mevsimlik lastik saklama; kışlık lastik depolama,commercial,hypothesis,unknown (no data source),validate with Search Console / keyword tool
+/hizmetler/arac-teslim-alma-transfer,aracı adresten alan oto servis,vale servis; evden araç alma bakım,commercial,hypothesis,unknown (no data source),validate with Search Console / keyword tool
+/hizmetler/yol-yardim-cekici,7/24 yol yardım Maslak,çekici Sarıyer; acil oto servis,transactional/urgent,hypothesis,unknown (no data source),validate with Search Console / keyword tool
+/hizmetler/oto-kuafor-boya-koruma,oto kuaför Maslak,boya koruma; pasta cila; iç temizlik,commercial,hypothesis,unknown (no data source),validate with Search Console / keyword tool
+/hizmetler/yedek-parca,Alfa Romeo yedek parça İstanbul,Lancia yedek parça; Jeep yedek parça,commercial,hypothesis,unknown (no data source),validate with Search Console / keyword tool
+/sigorta,kasko trafik sigortası (servis),kasko teklifi; hasar dosyası,commercial (conditional),hypothesis,unknown (no data source),validate with Search Console / keyword tool
+/iletisim,Milano Alfa iletişim,Atatürk Oto Sanayi Sitesi Maslak servis; yol tarifi,navigational,hypothesis,unknown (no data source),validate with Search Console / keyword tool
+/sss,Alfa Romeo bakım soruları,periyodik bakım ne zaman; ekspertiz neleri kapsar,informational,hypothesis,unknown (no data source),validate with Search Console / keyword tool
