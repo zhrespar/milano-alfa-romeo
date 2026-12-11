@@ -1,6 +1,6 @@
 # Proposed Sitemap & Page Architecture
 
-Status: **initial draft (2026-12-11)**, pending client answers in `../audit/MISSING_INFORMATION.md`. Language: **Turkish** (the current site and market are Turkish; English version only if the client confirms). Pages marked *(conditional)* are built only if the service is confirmed active.
+Status: **implemented 2026-12-11** for /, /hizmetler, 8 service pages, /hakkimizda, /iletisim, /sss (conditional pages and legal pages not built yet), pending client answers in `../audit/MISSING_INFORMATION.md`. Language: **Turkish** (the current site and market are Turkish; English version only if the client confirms). Pages marked *(conditional)* are built only if the service is confirmed active.
 
 ```
 /                                   Ana sayfa
@@ -9,8 +9,8 @@ Status: **initial draft (2026-12-11)**, pending client answers in `../audit/MISS
   /hizmetler/kaporta-boya
   /hizmetler/ekspertiz
   /hizmetler/lastik-otel
-  /hizmetler/arac-teslim-alma-transfer
-  /hizmetler/yol-yardim-cekici       (incl. Castrol Service Point, if confirmed)
+  /hizmetler/arac-teslim-alma
+  /hizmetler/yol-yardim       (incl. Castrol Service Point, if confirmed)
   /hizmetler/oto-kuafor-boya-koruma
   /hizmetler/yedek-parca
 /alfa-romeo-bakim-onarim            (conditional: specialist page, wording must not imply "yetkili")
@@ -32,8 +32,8 @@ Status: **initial draft (2026-12-11)**, pending client answers in `../audit/MISS
 | `/hizmetler/kaporta-boya` | Commercial | kaporta boya, boyasız göçük düzeltme | Kaporta, boya ve boyasız göçük onarımı | Service | Quote request |
 | `/hizmetler/ekspertiz` | Commercial/info | oto ekspertiz Maslak, 101 nokta kontrol | 101 noktada oto ekspertiz | Service | Appointment |
 | `/hizmetler/lastik-otel` | Commercial | lastik oteli İstanbul | Lastik otel ve mevsimlik lastik saklama | Service | Call |
-| `/hizmetler/arac-teslim-alma-transfer` | Commercial | aracı adresten alan servis | Aracınızı adresinizden alıp teslim ediyoruz | Service | Request pick-up |
-| `/hizmetler/yol-yardim-cekici` | Urgent/transactional | 7/24 yol yardım Maslak | 7/24 yol yardım ve çekici | Service | **Call emergency line** |
+| `/hizmetler/arac-teslim-alma` | Commercial | aracı adresten alan servis | Aracınızı adresinizden alıp teslim ediyoruz | Service | Request pick-up |
+| `/hizmetler/yol-yardim` | Urgent/transactional | 7/24 yol yardım Maslak | 7/24 yol yardım ve çekici | Service | **Call emergency line** |
 | `/hizmetler/oto-kuafor-boya-koruma` | Commercial | oto kuaför, boya koruma | Oto kuaför ve boya koruma | Service | Appointment |
 | `/hizmetler/yedek-parca` | Commercial | Alfa Romeo yedek parça İstanbul | Alfa Romeo, Lancia ve Jeep yedek parça | Service | Call / parts enquiry |
 | `/hakkimizda` | Trust / entity | Milano Alfa hakkında | 1998'den bugüne Milano Alfa | AboutPage, Organization | → services |
