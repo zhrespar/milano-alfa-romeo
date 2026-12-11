@@ -1,1 +1,92 @@
-{"status":"not started"}
+{
+  "status": "draft — values as published on client site 2026-12-11; confirmations pending (see docs/audit/MISSING_INFORMATION.md)",
+  "entities": [
+    {
+      "@id": "https://{DOMAIN}/#business",
+      "@type": [
+        "AutoRepair"
+      ],
+      "name": "TBD (candidates: Milano Alfa / Milano Grup)",
+      "legalName": "UNKNOWN",
+      "foundingDate": "1998",
+      "address": {
+        "streetAddress": "Atatürk Oto Sanayi Sitesi 2. Kısım, 16. Sokak No: 544-546, 592-593",
+        "addressLocality": "Sarıyer (Maslak)",
+        "addressRegion": "İstanbul",
+        "addressCountry": "TR",
+        "note": "district 'Sarıyer' is an assumption to confirm"
+      },
+      "geo": {
+        "latitude": 41.116769,
+        "longitude": 29.016169
+      },
+      "telephone": [
+        "+902122865270",
+        "+905322876271 (24/7 emergency)"
+      ],
+      "email": "info@milanoalfaromeo.com",
+      "openingHours": "UNKNOWN",
+      "sameAs": [],
+      "source": "https://milanoalfaromeo.com/?page=CNT"
+    },
+    {
+      "@id": "https://{DOMAIN}/#website",
+      "@type": "WebSite",
+      "publisher": "https://{DOMAIN}/#business",
+      "inLanguage": "tr-TR"
+    },
+    {
+      "@type": "Service",
+      "items": [
+        "Periyodik bakım ve mekanik",
+        "Kaporta/boya",
+        "Ekspertiz",
+        "Lastik otel",
+        "Araç teslim alma/transfer",
+        "Yol yardım/çekici",
+        "Oto kuaför/boya koruma",
+        "Yedek parça",
+        "Sigorta (conditional)",
+        "İkinci el satış (conditional)"
+      ],
+      "provider": "https://{DOMAIN}/#business"
+    }
+  ],
+  "relationships": [
+    {
+      "type": "partner",
+      "with": "Castrol (Castrol Service Point)",
+      "status": "stated on site, unconfirmed"
+    },
+    {
+      "type": "partner",
+      "with": "Inter Partner Assistance (towing)",
+      "status": "stated on site, unconfirmed"
+    }
+  ],
+  "brandsServiced": {
+    "stated": [
+      "Alfa Romeo",
+      "Lancia",
+      "Jeep"
+    ],
+    "logos_shown": [
+      "BMW",
+      "Land Rover",
+      "Mercedes-Benz",
+      "Jeep",
+      "Audi",
+      "Bentley",
+      "Honda",
+      "Jaguar",
+      "Kia",
+      "Maserati",
+      "Mazda",
+      "Nissan",
+      "Toyota",
+      "Volkswagen"
+    ],
+    "status": "confirm"
+  },
+  "notAuthorizedDealerClaim": true
+}
