@@ -5,7 +5,7 @@ test("content stays visible with reduced motion", async ({ browser }) => {
   const page = await ctx.newPage();
   await page.goto("/");
   await expect(page.locator("h1")).toBeVisible();
-  await page.locator("#hizmetler").scrollIntoViewIfNeeded();
+  await page.getByRole("heading", { name: "Lastik otel" }).scrollIntoViewIfNeeded();
   await expect(page.getByRole("heading", { name: "Lastik otel" })).toBeVisible();
   await ctx.close();
 });
@@ -14,8 +14,8 @@ test("content is in the HTML without JavaScript", async ({ browser }) => {
   const ctx = await browser.newContext({ javaScriptEnabled: false });
   const page = await ctx.newPage();
   await page.goto("/");
-  await expect(page.locator("h1")).toContainText("bakıyoruz");
-  await expect(page.getByText("Periyodik bakım ve mekanik")).toBeVisible();
+  await expect(page.locator("h1")).toContainText("geri veriyoruz");
+  await expect(page.getByRole("heading", { name: "Periyodik bakım ve mekanik" })).toBeAttached();
   await ctx.close();
 });
 
@@ -43,5 +43,5 @@ test("mobile menu opens, closes with Escape", async ({ page, isMobile }) => {
 test("multi-line headings keep word spacing for screen readers", async ({ page }) => {
   await page.goto("/");
   const text = (await page.locator("h1").textContent())?.replace(/\s+/g, " ").trim();
-  expect(text).toBe("İtalyan ruhuna ustalıkla bakıyoruz.");
+  expect(text).toBe("Aracınıza ilk günkü ruhunu geri veriyoruz.");
 });

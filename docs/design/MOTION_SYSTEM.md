@@ -12,3 +12,12 @@
 | Clip reveal | Team image | clip-path inset 0 0 100% 0 → 0, 1.1s |
 | Count-up | Fact numerals | 0 → value, 1.4s, final value in the SSR text |
 | Hover | Service rows | rosso rule grows (scaleX), arrow shifts 4px, 0.3s CSS |
+
+## Added 2026-12-11 (after the reference review)
+| Effect | Where | Spec |
+|---|---|---|
+| Hero settle-zoom | Home and page heroes (`data-hero-media`) | scale 1.12 → 1, 2.4s; then yPercent 0 → 12 scrubbed while scrolling out |
+| Parallax | Full-bleed bands (`data-parallax`) | yPercent −8 → 8, scrubbed |
+| Tile hover | Service tiles | image scale 1.05 over 1.2s, summary reveal, rosso rule grows |
+| Route transition | All pages (React `<ViewTransition>`) | 0.45s crossfade; the service tile image morphs into the service page hero (`hizmet-{slug}`) |
+All effects are disabled under `prefers-reduced-motion`, and the motion layer re-runs on every client navigation.

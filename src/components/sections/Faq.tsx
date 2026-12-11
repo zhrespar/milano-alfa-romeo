@@ -1,15 +1,23 @@
+import Link from "next/link";
 import { SectionLabel } from "@/components/ui/SectionLabel";
 import type { Faq as FaqItem } from "@/data/business";
 
-export function Faq({ items }: { items: FaqItem[] }) {
+type FaqProps = { items: FaqItem[]; index?: string; title?: string; showAllLink?: boolean };
+
+export function Faq({ items, index = "05", title = "Merak edilenler", showAllLink = false }: FaqProps) {
   return (
-    <section id="sss" aria-labelledby="sss-baslik" className="section-y scroll-mt-16 bg-carbon">
+    <section aria-labelledby="sss-baslik" className="section-y bg-carbon">
       <div className="container-x grid gap-12 md:grid-cols-12">
         <div className="md:col-span-4">
-          <SectionLabel index="05">Sıkça sorulanlar</SectionLabel>
+          <SectionLabel index={index}>Sıkça sorulanlar</SectionLabel>
           <h2 id="sss-baslik" className="mt-8 font-display text-h2 leading-[1.05]" data-reveal>
-            Merak edilenler
+            {title}
           </h2>
+          {showAllLink ? (
+            <p className="mt-6" data-reveal>
+              <Link href="/sss" className="text-sm underline decoration-rosso underline-offset-8 hover:text-ivory">Tüm sorular</Link>
+            </p>
+          ) : null}
         </div>
         <div className="md:col-span-8">
           {items.map((f) => (

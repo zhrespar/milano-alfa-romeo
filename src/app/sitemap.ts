@@ -1,7 +1,11 @@
 import type { MetadataRoute } from "next";
+import { services } from "@/data/services";
 import { siteUrl } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  // Add routes here as pages are implemented (docs/strategy/SITEMAP.md).
-  return [{ url: `${siteUrl}/`, changeFrequency: "monthly", priority: 1 }];
+  const pages = ["/", "/hizmetler", "/hakkimizda", "/iletisim", "/sss"];
+  return [
+    ...pages.map((p) => ({ url: `${siteUrl}${p === "/" ? "/" : p}`, changeFrequency: "monthly" as const, priority: p === "/" ? 1 : 0.8 })),
+    ...services.map((s) => ({ url: `${siteUrl}/hizmetler/${s.slug}`, changeFrequency: "monthly" as const, priority: 0.7 })),
+  ];
 }

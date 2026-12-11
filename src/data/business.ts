@@ -54,20 +54,6 @@ export const business = businessSchema.parse({
 
 export const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${business.geo.latitude},${business.geo.longitude}`;
 
-export type Service = { slug: string; name: string; summary: string };
-
-/** Services as published on the current site. Slugs follow docs/strategy/SITEMAP.md. */
-export const services: Service[] = [
-  { slug: "periyodik-bakim-mekanik", name: "Periyodik bakım ve mekanik", summary: "Filtre, yağ, fren, süspansiyon kontrolleri ve triger, debriyaj gibi ağır bakım işlemleri." },
-  { slug: "kaporta-boya", name: "Kaporta ve boya", summary: "Boyasız göçük düzeltme, boyalı göçük onarımı, plastik tampon ve parça onarımı." },
-  { slug: "ekspertiz", name: "101 nokta ekspertiz", summary: "OBD arıza tespiti, boya kalınlık ölçümü, tramer kontrolü, motor ve şanzıman testleri." },
-  { slug: "lastik-otel", name: "Lastik otel", summary: "Mevsimlik lastikleriniz temizlenir, etiketlenir ve bir sonraki sezona kadar saklanır." },
-  { slug: "arac-teslim-alma-transfer", name: "Araç teslim alma", summary: "Aracınız bulunduğunuz yerden alınır, işlemleri yapılır ve yeniden size teslim edilir." },
-  { slug: "yol-yardim-cekici", name: "7/24 yol yardım", summary: "Yolda kaldığınızda acil yol yardım ekibi; gerekirse çekici ile servise transfer." },
-  { slug: "oto-kuafor-boya-koruma", name: "Oto kuaför ve boya koruma", summary: "İç mekân detaylı temizlik, yüzeysel çizik giderme, boya ve plastik aksam parlatma." },
-  { slug: "yedek-parca", name: "Yedek parça", summary: "Alfa Romeo, Lancia ve Jeep başta olmak üzere kapsamlı yedek parça stoğu." },
-];
-
 export type TeamMember = { name: string; role: string; area: string };
 
 /** Published on the current About page; consent confirmed by user 2026-12-11. */

@@ -13,12 +13,12 @@ Legend: ✅ done · 🟡 in progress · ⬜ not started · ⛔ blocked. Only wor
 | 04 Visual Asset Inventory & Optimization | feature/website-audit | 🟡 (inventory only; optimization blocked on usage rights) |
 | 05 SEO, GEO & AEO Strategy | feature/seo-geo | 🟡 initial draft (100-query bank, keyword hypotheses, redirect map) |
 | 06 Sitemap & Page-Level Content Architecture | feature/seo-geo | 🟡 initial draft |
-| 07 Design Reference Analysis | feature/design-system | ⬜ optional — user will share URLs; concepts drafted first at user's request |
+| 07 Design Reference Analysis | feature/homepage | ✅ Pininfarina reviewed (DESIGN_REFERENCES.md) |
 | 08 Creative Direction & Design System | feature/design-system | ✅ Concept A + B elements approved 2026-12-11; tokens in DESIGN_SYSTEM.md |
-| 09 Homepage Implementation | feature/homepage | 🟡 built and tested — awaiting user acceptance |
-| 10 Internal Pages Implementation | feature/internal-pages | ⬜ |
+| 09 Homepage Implementation | feature/homepage | 🟡 v2 with imagery and richer motion — awaiting user acceptance |
+| 10 Internal Pages Implementation | feature/homepage | 🟡 /hizmetler, 8 service pages, /hakkimizda, /iletisim, /sss done; KVKK/cookie pages, contact form, conditional pages (sigorta, ikinci el) pending |
 | 11 Motion Design & Interactions | feature/motion-design | ⬜ |
-| 12 Technical SEO & Structured Data | feature/seo-geo | ⬜ |
+| 12 Technical SEO & Structured Data | feature/homepage | 🟡 legacy 301s, sitemap, breadcrumbs, Service/FAQ/Breadcrumb JSON-LD done; external validators pending (needs a public URL) |
 | 13 Conversion Functionality | feature/internal-pages | ⬜ |
 | 14 Performance & Accessibility Optimization | feature/performance | ⬜ |
 | 15 Final Quality Assurance | develop | ⬜ |

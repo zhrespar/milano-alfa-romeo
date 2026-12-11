@@ -46,9 +46,9 @@ export function Header() {
           <ul className="flex items-center gap-10 text-sm">
             {navItems.map((item) => (
               <li key={item.href}>
-                <a href={item.href} className="text-ivory/80 transition-colors hover:text-ivory">
+                <Link href={item.href} className="text-ivory/80 transition-colors hover:text-ivory">
                   {item.label}
-                </a>
+                </Link>
               </li>
             ))}
           </ul>
@@ -86,14 +86,13 @@ export function Header() {
         <ul className="space-y-2">
           {navItems.map((item, i) => (
             <li key={item.href} className="border-b border-silver/15">
-              <a
-                href={item.href}
+              <Link href={item.href}
                 onClick={() => setOpen(false)}
                 className="flex items-baseline gap-4 py-4 font-display text-4xl"
               >
                 <span className="text-sm text-rosso">0{i + 1}</span>
                 {item.label}
-              </a>
+              </Link>
             </li>
           ))}
         </ul>

@@ -1,5 +1,7 @@
 import type { Metadata, Viewport } from "next";
+import { ViewTransition } from "react";
 import { Bodoni_Moda, Instrument_Sans } from "next/font/google";
+import { MotionRoot } from "@/components/animations/MotionRoot";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { MobileActionBar } from "@/components/layout/MobileActionBar";
@@ -57,11 +59,14 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           İçeriğe geç
         </a>
         <Header />
-        <main id="icerik">{children}</main>
+        <main id="icerik">
+          <ViewTransition>{children}</ViewTransition>
+        </main>
         <Footer />
         <MobileActionBar />
         <JsonLd data={businessSchema()} />
         <JsonLd data={websiteSchema()} />
+        <MotionRoot />
       </body>
     </html>
   );

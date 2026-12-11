@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Wordmark } from "@/components/ui/Wordmark";
 import { business, mapsUrl } from "@/data/business";
 import { navItems } from "./nav";
@@ -29,9 +30,9 @@ export function Footer() {
           <ul className="space-y-2">
             {navItems.map((item) => (
               <li key={item.href}>
-                <a href={item.href} className="hover:text-ivory">
+                <Link href={item.href} className="hover:text-ivory">
                   {item.label}
-                </a>
+                </Link>
               </li>
             ))}
           </ul>

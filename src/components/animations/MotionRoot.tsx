@@ -3,6 +3,7 @@
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { usePathname } from "next/navigation";
 
 gsap.registerPlugin(useGSAP, ScrollTrigger);
 
@@ -14,8 +15,12 @@ gsap.registerPlugin(useGSAP, ScrollTrigger);
  *   [data-reveal]  → fade + rise on scroll
  *   [data-clip]    → clip-path reveal on scroll
  *   [data-count]   → numeric count-up (final value already in the HTML)
+ *   [data-parallax] → background image drifts slower than the page (scrubbed)
+ *   [data-hero-media] → hero image settles from a slight zoom, then drifts on scroll
+ * Re-runs on every client-side navigation.
  */
 export function MotionRoot() {
+  const pathname = usePathname();
   useGSAP(() => {
     const mm = gsap.matchMedia();
     mm.add("(prefers-reduced-motion: no-preference)", () => {
@@ -48,6 +53,27 @@ export function MotionRoot() {
         });
       });
 
+      gsap.utils.toArray<HTMLElement>("[data-hero-media]").forEach((el) => {
+        gsap.from(el, { scale: 1.12, duration: 2.4, ease: "power2.out" });
+        gsap.to(el, {
+          yPercent: 12,
+          ease: "none",
+          scrollTrigger: { trigger: el.parentElement, start: "top top", end: "bottom top", scrub: true },
+        });
+      });
+
+      gsap.utils.toArray<HTMLElement>("[data-parallax]").forEach((el) => {
+        gsap.fromTo(
+          el,
+          { yPercent: -8 },
+          {
+            yPercent: 8,
+            ease: "none",
+            scrollTrigger: { trigger: el.parentElement, start: "top bottom", end: "bottom top", scrub: true },
+          },
+        );
+      });
+
       gsap.utils.toArray<HTMLElement>("[data-count]").forEach((el) => {
         const target = Number(el.dataset.count);
         const state = { v: 0 };
@@ -63,7 +89,7 @@ export function MotionRoot() {
       });
     });
     return () => mm.revert();
-  });
+  }, { dependencies: [pathname], revertOnUpdate: true });
 
   return null;
 }

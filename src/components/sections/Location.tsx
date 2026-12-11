@@ -2,17 +2,18 @@ import { Cta } from "@/components/ui/Cta";
 import { SectionLabel } from "@/components/ui/SectionLabel";
 import { business, mapsUrl } from "@/data/business";
 
-export function Location() {
+export function Location({ index = "06", headingLevel = "h2" }: { index?: string; headingLevel?: "h1" | "h2" }) {
+  const Heading = headingLevel;
   const { address, openingHours } = business;
   return (
-    <section id="iletisim" aria-labelledby="iletisim-baslik" className="section-y scroll-mt-16 bg-ivory text-carbon">
+    <section aria-labelledby="iletisim-baslik" className="section-y bg-ivory text-carbon">
       <div className="container-x grid gap-12 md:grid-cols-12">
         <div className="md:col-span-4">
-          <SectionLabel index="06" tone="light">İletişim</SectionLabel>
-          <h2 id="iletisim-baslik" data-lines className="mt-8 font-display text-h2 leading-[1.05]">
+          <SectionLabel index={index} tone="light">İletişim</SectionLabel>
+          <Heading id="iletisim-baslik" data-lines className="mt-8 font-display text-h2 leading-[1.05]">
             <span className="line"><span>Maslak&apos;ta,</span></span>{" "}
-            <span className="line"><span className="italic text-rosso">oto sanayinin kalbinde.</span></span>{" "}
-          </h2>
+            <span className="line"><span className="italic text-rosso">oto sanayinin kalbinde.</span></span>
+          </Heading>
         </div>
         <div className="grid gap-10 sm:grid-cols-2 md:col-span-8" data-reveal>
           <address className="not-italic">

@@ -1,4 +1,3 @@
-import { MotionRoot } from "@/components/animations/MotionRoot";
 import { Emergency } from "@/components/sections/Emergency";
 import { Faq } from "@/components/sections/Faq";
 import { Hero } from "@/components/sections/Hero";
@@ -20,10 +19,9 @@ export default function HomePage() {
       <Process />
       <Team />
       <Emergency />
-      <Faq items={homeFaqs} />
+      <Faq items={homeFaqs} showAllLink />
       <Location />
       <JsonLd data={faqSchema(homeFaqs)} />
-      <MotionRoot />
     </>
   );
 }

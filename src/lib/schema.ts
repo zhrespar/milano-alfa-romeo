@@ -1,4 +1,5 @@
-import { business, services, type Faq } from "@/data/business";
+import { business, type Faq } from "@/data/business";
+import { services } from "@/data/services";
 import { businessId, siteUrl, websiteId } from "@/lib/site";
 
 export function businessSchema() {
@@ -26,7 +27,7 @@ export function businessSchema() {
       name: "Hizmetler",
       itemListElement: services.map((s) => ({
         "@type": "Offer",
-        itemOffered: { "@type": "Service", name: s.name, description: s.summary },
+        itemOffered: { "@id": `${siteUrl}/hizmetler/${s.slug}#service` },
       })),
     },
     ...(openingHours.length ? { openingHours: openingHours.map((o) => `${o.days} ${o.hours}`) } : {}),
@@ -54,6 +55,32 @@ export function faqSchema(faqs: Faq[]) {
       "@type": "Question",
       name: f.question,
       acceptedAnswer: { "@type": "Answer", text: f.answer },
+    })),
+  };
+}
+
+export function serviceSchema(s: { slug: string; title: string; metaDescription: string }) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": `${siteUrl}/hizmetler/${s.slug}#service`,
+    name: s.title,
+    description: s.metaDescription,
+    url: `${siteUrl}/hizmetler/${s.slug}`,
+    provider: { "@id": businessId },
+    areaServed: { "@type": "City", name: "İstanbul" },
+  };
+}
+
+export function breadcrumbSchema(items: { name: string; href: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((item, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: item.name,
+      item: `${siteUrl}${item.href}`,
     })),
   };
 }

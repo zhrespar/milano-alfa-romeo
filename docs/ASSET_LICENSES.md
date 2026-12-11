@@ -6,6 +6,7 @@ No asset may be placed in `public/` or committed unless its usage right is recor
 |---|---|---|---|---|
 | Client photos on milanoalfaromeo.com (`/_data/...`) | Client website | Client grants usage rights | User (TrairX) | 2026-12-11 |
 | Team names & portraits (About page) | Client website | Consent confirmed | User (TrairX) | 2026-12-11 |
+| AI-generated illustrative images (11): `public/images/optimized/{hero-atolye, yenilenmis-klasik, mekanik-motor, kaporta-boya-kabini, ekspertiz-boya-olcum, ekspertiz-obd, lastik-otel, arac-teslim-anahtar, yol-yardim-cekici, oto-kuafor-pasta-cila, yedek-parca}-*.{avif,webp}` | Generated with Figma AI (gpt-image-2.5-flare) in the TrairX-side Figma file "Milano Alfa — Site Imagery"; originals in git-ignored `assets/originals/ai/` | Generated content; usage approved by user (paid Figma AI credits) | User (TrairX) | 2026-12-11 |
 | `public/brand/milano-alfa-wordmark.svg` | Vector trace of the "MILANOALFA" wordmark in `/_data/_company/logo.png` (307×70) | Client logo, client-owned | User (TrairX) | 2026-12-11 |
 
 ## Notes
@@ -13,3 +14,5 @@ No asset may be placed in `public/` or committed unless its usage right is recor
 - The wordmark trace comes from a 70 px-high source: shapes are faithful but edges are slightly soft at large sizes. Replace with the original vector if one exists.
 - Existing photos are cleared but too low-resolution (≤ 609 px) for premium full-bleed use; new photography is still recommended.
 - Third-party car-maker and insurer logos remain **not cleared** (their trademarks).
+- AI images are atmospheric illustrations only. They contain no people's faces, no logos and no brand-specific car designs (a first hero render that showed an Alfa Romeo-style shield grille was discarded and regenerated). They are never captioned or described as the client's facility, team or vehicles. Replace them with real photography when a shoot happens.
+- Check the Figma AI / model provider terms for commercial use before production (TrairX legal).
