@@ -11,6 +11,8 @@ const routes = [
   "/hizmetler/yol-yardim",
   "/hizmetler/oto-kuafor-boya-koruma",
   "/hizmetler/yedek-parca",
+  "/markalar",
+  "/calismalarimiz",
   "/hakkimizda",
   "/iletisim",
   "/sss",
@@ -73,4 +75,19 @@ test("legacy URLs 301 to their new equivalents", async ({ request }) => {
     expect(res.status(), from).toBe(301);
     expect(new URL(res.headers()["location"], "http://x").pathname, from).toBe(to);
   }
+});
+
+test("brands page lists brands and only confirmed partners", async ({ page }) => {
+  await page.goto("/markalar");
+  for (const name of ["Alfa Romeo", "BMW", "Allianz Sigorta", "Castrol Service Point"]) {
+    await expect(page.getByRole("main").getByText(name, { exact: true }).first()).toBeAttached();
+  }
+  // Held back until the client confirms them (src/data/brands.ts).
+  await expect(page.getByText("Güneş Sigorta")).toHaveCount(0);
+  await expect(page.getByText("ERGO Sigorta")).toHaveCount(0);
+});
+
+test("work gallery shows real photos with captions", async ({ page }) => {
+  await page.goto("/calismalarimiz");
+  await expect(page.locator("main figure figcaption")).toHaveCount(6);
 });

@@ -9,7 +9,7 @@ const targets = [
   { name: "mobile", options: { ...devices["iPhone 13"] } },
 ];
 
-const pages = [["home", "/"], ["hizmetler", "/hizmetler"], ["hizmet-ekspertiz", "/hizmetler/ekspertiz"], ["hakkimizda", "/hakkimizda"], ["iletisim", "/iletisim"], ["sss", "/sss"]];
+const pages = [["markalar", "/markalar"], ["calismalarimiz", "/calismalarimiz"], ["home", "/"], ["hizmetler", "/hizmetler"], ["hizmet-ekspertiz", "/hizmetler/ekspertiz"], ["hakkimizda", "/hakkimizda"], ["iletisim", "/iletisim"], ["sss", "/sss"]];
 
 const browser = await chromium.launch();
 for (const t of targets) {

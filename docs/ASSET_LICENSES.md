@@ -16,3 +16,4 @@ No asset may be placed in `public/` or committed unless its usage right is recor
 - Third-party car-maker and insurer logos remain **not cleared** (their trademarks).
 - AI images are atmospheric illustrations only. They contain no people's faces, no logos and no brand-specific car designs (a first hero render that showed an Alfa Romeo-style shield grille was discarded and regenerated). They are never captioned or described as the client's facility, team or vehicles. Replace them with real photography when a shoot happens.
 - Check the Figma AI / model provider terms for commercial use before production (TrairX legal).
+- Real photos from the client's current site (2026-12-11, rights confirmed by user): `servis-cephe` (home "other brands" banner) and 6 Galeri collages `is-*` (originals in git-ignored assets/originals/work). Signage in them shows Alfa Romeo, Lancia, Jeep and Castrol marks as they appear on the real facade. Licence plates still to be blurred.

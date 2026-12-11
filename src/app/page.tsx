@@ -1,3 +1,4 @@
+import { BrandMarquee } from "@/components/sections/BrandMarquee";
 import { Emergency } from "@/components/sections/Emergency";
 import { Faq } from "@/components/sections/Faq";
 import { Hero } from "@/components/sections/Hero";
@@ -16,11 +17,12 @@ export default function HomePage() {
       <Hero />
       <Manifesto />
       <ServicesIndex />
+      <BrandMarquee />
       <Process />
-      <Team />
+      <Team index="05" />
       <Emergency />
-      <Faq items={homeFaqs} showAllLink />
-      <Location />
+      <Faq items={homeFaqs} index="06" showAllLink />
+      <Location index="07" />
       <JsonLd data={faqSchema(homeFaqs)} />
     </>
   );

@@ -21,6 +21,10 @@ const ai = (name: string, alt: string, height = 1024): SiteImage => ({
   ai: true,
 });
 
+const real = (name: string, alt: string, width: number, height: number, widths: number[]): SiteImage => ({
+  name, alt, width, height, widths, ai: false,
+});
+
 export const images = {
   hero: ai("hero-atolye", "Karanlık bir atölyede lift üzerinde duran kırmızı spor sedan", 864),
   classic: ai("yenilenmis-klasik", "Siyah stüdyoda yenilenmiş kırmızı klasik İtalyan coupe, yandan görünüm", 864),
@@ -33,6 +37,7 @@ export const images = {
   tow: ai("yol-yardim-cekici", "Gece yağmurlu yolda bir aracı yükleyen çekici"),
   detailing: ai("oto-kuafor-pasta-cila", "Kırmızı boya üzerinde pasta cila makinesi; yarısı çizikli, yarısı ayna gibi parlak"),
   parts: ai("yedek-parca", "Fren diski, debriyaj seti, triger kayışı, buji ve filtrelerden oluşan yedek parçalar"),
+  facade: real("servis-cephe", "Milano Alfa servisinin Maslak'taki cephesi; önünde servis için bekleyen araçlar", 800, 285, [800]),
   team: {
     name: "milano-alfa-ekip",
     alt: "Milano Alfa servis ekibi, iş kıyafetleriyle atölyede bir arada",
@@ -42,3 +47,13 @@ export const images = {
     ai: false,
   } satisfies SiteImage,
 } as const;
+
+/** Real work photos from the client's previous site (Galeri page). Captions state only what the photo shows. */
+export const workPhotos = [
+  { image: real("is-atolye-giris", "Milano Alfa servis girişi ve önünde park etmiş müşteri araçları", 960, 474, [640, 960]), title: "Servis girişimiz", brand: null, caption: "Maslak Atatürk Oto Sanayi Sitesi'ndeki servis girişimiz." },
+  { image: real("is-bmw-4-serisi", "BMW 4 Serisi coupe: kaporta onarımının farklı aşamalarından kareler", 960, 720, [640, 960]), title: "BMW 4 Serisi", brand: "BMW", caption: "Ön ve arka kaporta onarımı; hasar, söküm ve teslim aşamaları." },
+  { image: real("is-mercedes-e-coupe", "Mat siyah Mercedes-Benz E Coupe AMG, atölye önünde farklı açılardan", 960, 720, [640, 960]), title: "Mercedes-Benz E Coupe AMG", brand: "Mercedes-Benz", caption: "Atölyemizde çalışılan Mercedes-Benz E Coupe AMG." },
+  { image: real("is-audi-a6-allroad", "Audi A6 Allroad: ön kaporta hasarı ve onarım süreci", 960, 720, [640, 960]), title: "Audi A6 Allroad", brand: "Audi", caption: "Ön kaporta hasarlı Audi A6 Allroad'un onarım süreci." },
+  { image: real("is-bmw-3-serisi", "Mavi BMW 3 Serisi kaputu açık halde atölyede, yanında bir usta", 960, 720, [640, 960]), title: "BMW 3 Serisi", brand: "BMW", caption: "Mekanik bakım sırasında BMW 3 Serisi." },
+  { image: real("is-kia-sorento", "Siyah Kia Sorento atölye önünde", 960, 720, [640, 960]), title: "Kia Sorento", brand: "Kia", caption: "Atölyemizde çalışılan Kia Sorento." },
+] as const;

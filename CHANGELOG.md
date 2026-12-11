@@ -14,3 +14,4 @@ All notable changes are documented here. Format: [Keep a Changelog](https://keep
 - Separate pages: /hizmetler, 8 service pages (/hizmetler/[slug]), /hakkimizda, /iletisim, /sss, each with a unique title, description, canonical, breadcrumbs and JSON-LD (Service, BreadcrumbList, FAQPage, ItemList, AboutPage, ContactPage).
 - Legacy `/?page=` and `/Home/...` URLs 301 to their new equivalents (src/proxy.ts); unknown service slugs return a real 404.
 - Motion: hero settle-zoom, scrubbed parallax, tile hover reveals, React view-transition route crossfade and tile→hero morph.
+- /markalar (16 serviced brands, anlaşmalı sigorta şirketleri, Castrol Service Point; CollectionPage + ItemList + FAQPage JSON-LD) and /calismalarimiz (real workshop photos; ImageGallery JSON-LD). Home brand marquee; real facade photo on /hakkimizda; brand FAQs on /sss.
