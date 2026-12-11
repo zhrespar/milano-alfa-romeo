@@ -16,10 +16,10 @@ Legend: ✅ done · 🟡 in progress · ⬜ not started · ⛔ blocked. Only wor
 | 07 Design Reference Analysis | feature/homepage | ✅ Pininfarina reviewed (DESIGN_REFERENCES.md) |
 | 08 Creative Direction & Design System | feature/design-system | ✅ Concept A + B elements approved 2026-12-11; tokens in DESIGN_SYSTEM.md |
 | 09 Homepage Implementation | feature/homepage | ✅ accepted by user 2026-12-11 |
-| 10 Internal Pages Implementation | feature/homepage | 🟡 /hizmetler, 8 service pages, /hakkimizda, /iletisim, /sss done; KVKK/cookie pages, contact form, conditional pages (sigorta, ikinci el) pending |
+| 10 Internal Pages Implementation | feature/homepage | 🟡 /hizmetler, 8 service pages, /hakkimizda, /iletisim, /sss done; KVKK/cookie pages, conditional pages (sigorta, ikinci el) pending |
 | 11 Motion Design & Interactions | feature/motion-design | ⬜ |
 | 12 Technical SEO & Structured Data | feature/homepage | 🟡 legacy 301s, sitemap, breadcrumbs, Service/FAQ/Breadcrumb JSON-LD done; external validators pending (needs a public URL) |
-| 13 Conversion Functionality | feature/internal-pages | ⬜ |
+| 13 Conversion Functionality | feature/contact-form | 🟡 contact form built; delivery provider and KVKK text pending |
 | 14 Performance & Accessibility Optimization | feature/performance | ⬜ |
 | 15 Final Quality Assurance | develop | ⬜ |
 | 16 Production Preparation & GitHub Release | feature/deployment | ⬜ (v1.0.0 tag needs approval) |
