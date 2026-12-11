@@ -8,10 +8,10 @@ Legend: ✅ done · 🟡 in progress · ⬜ not started · ⛔ blocked. Only wor
 |---|---|---|
 | 00 Environment Inspection & GitHub Initialization | main | ✅ |
 | 01 Project Architecture & Documentation | main | ✅ |
-| 02 Existing Website Discovery & Technical Audit | feature/website-audit | 🟡 |
-| 03 Business Entity & Content Extraction | feature/website-audit | 🟡 |
+| 02 Existing Website Discovery & Technical Audit | feature/website-audit | ✅ initial audit (no GSC/analytics data) |
+| 03 Business Entity & Content Extraction | feature/website-audit | 🟡 extracted; client confirmation pending |
 | 04 Visual Asset Inventory & Optimization | feature/website-audit | 🟡 (inventory only; optimization blocked on usage rights) |
-| 05 SEO, GEO & AEO Strategy | feature/seo-geo | 🟡 initial draft |
+| 05 SEO, GEO & AEO Strategy | feature/seo-geo | 🟡 initial draft (100-query bank, keyword hypotheses, redirect map) |
 | 06 Sitemap & Page-Level Content Architecture | feature/seo-geo | 🟡 initial draft |
 | 07 Design Reference Analysis | feature/design-system | ⛔ waiting for reference URLs |
 | 08 Creative Direction & Design System | feature/design-system | ⬜ needs approval of 1 of 3 concepts |
