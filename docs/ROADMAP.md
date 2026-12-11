@@ -2,7 +2,7 @@
 
 Legend: ✅ done · 🟡 in progress · ⬜ not started · ⛔ blocked. Only work that was actually done is marked ✅.
 
-**Current phase:** PHASE 08 — creative concept approval.
+**Current phase:** PHASE 09 — homepage acceptance.
 
 | Phase | Branch | Status |
 |---|---|---|
@@ -14,8 +14,8 @@ Legend: ✅ done · 🟡 in progress · ⬜ not started · ⛔ blocked. Only wor
 | 05 SEO, GEO & AEO Strategy | feature/seo-geo | 🟡 initial draft (100-query bank, keyword hypotheses, redirect map) |
 | 06 Sitemap & Page-Level Content Architecture | feature/seo-geo | 🟡 initial draft |
 | 07 Design Reference Analysis | feature/design-system | ⬜ optional — user will share URLs; concepts drafted first at user's request |
-| 08 Creative Direction & Design System | feature/design-system | 🟡 3 concepts drafted — awaiting approval |
-| 09 Homepage Implementation | feature/homepage | ⬜ |
+| 08 Creative Direction & Design System | feature/design-system | ✅ Concept A + B elements approved 2026-12-11; tokens in DESIGN_SYSTEM.md |
+| 09 Homepage Implementation | feature/homepage | 🟡 built and tested — awaiting user acceptance |
 | 10 Internal Pages Implementation | feature/internal-pages | ⬜ |
 | 11 Motion Design & Interactions | feature/motion-design | ⬜ |
 | 12 Technical SEO & Structured Data | feature/seo-geo | ⬜ |
