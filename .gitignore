@@ -39,3 +39,24 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# --- Milano Alfa Romeo project rules ---
+# allow committing the example env file only
+!.env.example
+# playwright / lighthouse output
+/test-results/
+/playwright-report/
+/blob-report/
+/.lighthouseci/
+# temp & OS files
+*.tmp
+*.swp
+*.log
+Thumbs.db
+# original media without verified usage rights (never commit)
+/assets/originals/*
+!/assets/originals/.gitkeep
+# confidential client / TrairX documents
+/confidential/
+/private/
+*.confidential.*
