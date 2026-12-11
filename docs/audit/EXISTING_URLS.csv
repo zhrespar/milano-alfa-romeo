@@ -1,1 +1,33 @@
 url,status,title,notes
+http://milanoalfaromeo.com/,200,Milano Alfaromeo,Home; also served on https and www (duplicate hosts)
+https://milanoalfaromeo.com/?page=ABT,200,Milano Alfaromeo,About
+https://milanoalfaromeo.com/?page=CNT,200,Milano Alfaromeo,Contact
+https://milanoalfaromeo.com/?page=CAMP,200,Milano Alfaromeo,Campaigns (stale 2014)
+https://milanoalfaromeo.com/?page=GLRY,200,Milano Alfaromeo,Gallery (empty)
+https://milanoalfaromeo.com/?page=SAT,200,Milano Alfaromeo,Used cars (stale)
+https://milanoalfaromeo.com/?page=SVC&id=MEK,200,Milano Alfaromeo,Mechanical
+https://milanoalfaromeo.com/?page=SVC&id=KAP,200,Milano Alfaromeo,Body/paint
+https://milanoalfaromeo.com/?page=SVC&id=SIG,200,Milano Alfaromeo,Insurance
+https://milanoalfaromeo.com/?page=SVC&id=EKS,200,Milano Alfaromeo,Inspection
+https://milanoalfaromeo.com/?page=SVC&id=LAS,200,Milano Alfaromeo,Tyre hotel
+https://milanoalfaromeo.com/?page=SVC&id=TRA,200,Milano Alfaromeo,Vehicle transfer
+https://milanoalfaromeo.com/?page=SVC&id=CAS,200,Milano Alfaromeo,Castrol service point
+https://milanoalfaromeo.com/?page=SVC&id=YOL,200,Milano Alfaromeo,Roadside assistance
+https://milanoalfaromeo.com/?page=SVC&id=KUA,200,Milano Alfaromeo,Detailing
+https://milanoalfaromeo.com/?page=SVC&id=YDK,200,Milano Alfaromeo,Spare parts
+http://milanoalfaromeo.com/Home/About,404,,Listed in sitemap.xml (2015) but returns 404
+http://milanoalfaromeo.com/Home/Contact,404,,Listed in sitemap.xml (2015) but returns 404
+http://milanoalfaromeo.com/Home/Campaign,404,,Listed in sitemap.xml (2015) but returns 404
+http://milanoalfaromeo.com/Home/VehicleDetail,404,,Listed in sitemap.xml (2015) but returns 404
+http://milanoalfaromeo.com/Home/ServiceDetail/MEK,404,,Listed in sitemap.xml (2015) but returns 404
+http://milanoalfaromeo.com/Home/ServiceDetail/SIG,404,,Listed in sitemap.xml (2015) but returns 404
+http://milanoalfaromeo.com/Home/ServiceDetail/KAP,404,,Listed in sitemap.xml (2015) but returns 404
+http://milanoalfaromeo.com/Home/ServiceDetail/EKS,404,,Listed in sitemap.xml (2015) but returns 404
+http://milanoalfaromeo.com/Home/ServiceDetail/LAS,404,,Listed in sitemap.xml (2015) but returns 404
+http://milanoalfaromeo.com/Home/ServiceDetail/TRA,404,,Listed in sitemap.xml (2015) but returns 404
+http://milanoalfaromeo.com/Home/ServiceDetail/CAS,404,,Listed in sitemap.xml (2015) but returns 404
+http://milanoalfaromeo.com/Home/ServiceDetail/YOL,404,,Listed in sitemap.xml (2015) but returns 404
+http://milanoalfaromeo.com/Home/ServiceDetail/KUA,404,,Listed in sitemap.xml (2015) but returns 404
+http://milanoalfaromeo.com/Home/ServiceDetail/YDK,404,,Listed in sitemap.xml (2015) but returns 404
+https://milanoalfaromeo.com/robots.txt,404,,missing
+https://milanoalfaromeo.com/sitemap.xml,200,,outdated (2015)
