@@ -106,3 +106,14 @@
     animation: none !important;
   }
 }
+
+/* Brand marquee: two identical tracks scroll as one loop. Static and wrapping under reduced motion. */
+.marquee { display: flex; width: max-content; }
+.marquee-track { display: flex; animation: marquee 60s linear infinite; }
+.marquee:hover .marquee-track { animation-play-state: paused; }
+@keyframes marquee { to { transform: translateX(-100%); } }
+@media (prefers-reduced-motion: reduce) {
+  .marquee { width: auto; padding-inline: 1.5rem; }
+  .marquee-track { animation: none; flex-wrap: wrap; row-gap: 1rem; }
+  .marquee-track[aria-hidden] { display: none; }
+}

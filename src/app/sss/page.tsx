@@ -3,6 +3,7 @@ import { CtaBand } from "@/components/sections/CtaBand";
 import { Faq } from "@/components/sections/Faq";
 import { PageHero } from "@/components/sections/PageHero";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { brandFaqs } from "@/data/brands";
 import { homeFaqs } from "@/data/business";
 import { images } from "@/data/images";
 import { services } from "@/data/services";
@@ -16,7 +17,7 @@ export const metadata: Metadata = {
 };
 
 // One canonical list: home FAQs plus each service's FAQs, de-duplicated by question.
-const allFaqs = [...homeFaqs, ...services.flatMap((s) => s.faqs)].filter(
+const allFaqs = [...homeFaqs, ...brandFaqs, ...services.flatMap((s) => s.faqs)].filter(
   (f, i, arr) => arr.findIndex((x) => x.question === f.question) === i,
 );
 

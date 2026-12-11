@@ -13,7 +13,7 @@ export function Process() {
       <div className="container-x">
         <div className="grid gap-8 md:grid-cols-12">
           <div className="md:col-span-4">
-            <SectionLabel index="03">Süreç</SectionLabel>
+            <SectionLabel index="04">Süreç</SectionLabel>
           </div>
           <h2 id="surec-baslik" data-lines className="font-display text-h2 leading-[1.05] md:col-span-8">
             <span className="line"><span>Servise gelmek zorunda değilsiniz.</span></span>{" "}

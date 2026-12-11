@@ -3,6 +3,7 @@ import { CtaBand } from "@/components/sections/CtaBand";
 import { PageHero } from "@/components/sections/PageHero";
 import { Team } from "@/components/sections/Team";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { Picture } from "@/components/ui/Picture";
 import { SectionLabel } from "@/components/ui/SectionLabel";
 import { business } from "@/data/business";
 import { images } from "@/data/images";
@@ -52,6 +53,10 @@ export default function AboutPage() {
                 sigorta hizmetleri de sunuyor.
               </p>
             </div>
+            <figure data-clip className="mt-12 overflow-hidden">
+              <Picture image={images.facade} sizes="(min-width: 768px) 800px, 100vw" imgClassName="h-auto w-full" />
+              <figcaption className="mt-4 text-sm text-stone">Servisimizin Maslak&apos;taki cephesi.</figcaption>
+            </figure>
             <ol className="mt-14 border-t border-carbon/15">
               {milestones.map((m) => (
                 <li key={m.year} data-reveal className="grid gap-4 border-b border-carbon/15 py-8 md:grid-cols-[10rem_1fr]">
