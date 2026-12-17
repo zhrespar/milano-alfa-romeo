@@ -2,7 +2,7 @@
 
 Date: 2026-12-11 · Total: **100 queries** · Language: Turkish (client market).
 
-Purpose: baseline and post-launch measurement on ChatGPT, Claude, Gemini, Perplexity, Google AI Mode (and Google/Bing SERP). **No measurements have been run yet; no scores exist.** Scoorpe integration not verified.
+Purpose: baseline and post-launch measurement on ChatGPT, Claude, Gemini, Perplexity, Google AI Mode (and Google/Bing SERP). **No measurements have been run yet; no scores exist.** Measurement and Scoorpe integration are out of scope (user decision 2026-12-11); the bank is kept as a content-coverage checklist.
 
 Recording template per run: `date, platform, model/mode, location, query_id, brand_mentioned (y/n), cited_url, position/rank-in-answer, competitors_mentioned, accuracy_issues, notes`.
 

@@ -2,7 +2,7 @@
 
 Legend: ✅ done · 🟡 in progress · ⬜ not started · ⛔ blocked. Only work that was actually done is marked ✅.
 
-**Current phase:** PHASE 02–06 (research & strategy) — stops before creative direction (needs design reference URLs from client side).
+**Current phase:** PHASE 10/13 — remaining internal pages (KVKK, cookies, conditional pages) and conversion (contact form).
 
 | Phase | Branch | Status |
 |---|---|---|
@@ -13,18 +13,18 @@ Legend: ✅ done · 🟡 in progress · ⬜ not started · ⛔ blocked. Only wor
 | 04 Visual Asset Inventory & Optimization | feature/website-audit | 🟡 (inventory only; optimization blocked on usage rights) |
 | 05 SEO, GEO & AEO Strategy | feature/seo-geo | 🟡 initial draft (100-query bank, keyword hypotheses, redirect map) |
 | 06 Sitemap & Page-Level Content Architecture | feature/seo-geo | 🟡 initial draft |
-| 07 Design Reference Analysis | feature/design-system | ⛔ waiting for reference URLs |
-| 08 Creative Direction & Design System | feature/design-system | ⬜ needs approval of 1 of 3 concepts |
-| 09 Homepage Implementation | feature/homepage | ⬜ |
-| 10 Internal Pages Implementation | feature/internal-pages | ⬜ |
+| 07 Design Reference Analysis | feature/homepage | ✅ Pininfarina reviewed (DESIGN_REFERENCES.md) |
+| 08 Creative Direction & Design System | feature/design-system | ✅ Concept A + B elements approved 2026-12-11; tokens in DESIGN_SYSTEM.md |
+| 09 Homepage Implementation | feature/homepage | ✅ accepted by user 2026-12-11 |
+| 10 Internal Pages Implementation | feature/homepage | 🟡 /hizmetler, 8 service pages, /hakkimizda, /iletisim, /sss done; KVKK/cookie pages, conditional pages (sigorta, ikinci el) pending |
 | 11 Motion Design & Interactions | feature/motion-design | ⬜ |
-| 12 Technical SEO & Structured Data | feature/seo-geo | ⬜ |
-| 13 Conversion Functionality | feature/internal-pages | ⬜ |
+| 12 Technical SEO & Structured Data | feature/homepage | 🟡 legacy 301s, sitemap, breadcrumbs, Service/FAQ/Breadcrumb JSON-LD done; external validators pending (needs a public URL) |
+| 13 Conversion Functionality | feature/contact-form | 🟡 contact form built; delivery provider and KVKK text pending |
 | 14 Performance & Accessibility Optimization | feature/performance | ⬜ |
 | 15 Final Quality Assurance | develop | ⬜ |
 | 16 Production Preparation & GitHub Release | feature/deployment | ⬜ (v1.0.0 tag needs approval) |
 | 17 Technical Handover to TrairX | main | ⬜ |
-| 18 Post-Launch Scoorpe Visibility Measurement Plan | develop | ⬜ |
+| 18 Post-Launch Scoorpe Visibility Measurement Plan | — | ❌ removed from scope (user decision 2026-12-11) |
 
 ## Phase details (tasks · dependencies · acceptance criteria)
 

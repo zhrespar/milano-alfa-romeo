@@ -27,3 +27,8 @@ Priority questions for the client (via TrairX). Nothing below may be invented.
 
 ## Design
 18. Premium reference website URLs (required before Phase 07/08).
+
+## Added 2026-12-11 — brands and partners (/markalar)
+- Confirm the insurance partner list. Shown with current trade names: Allianz (ex Koç Allianz), Anadolu, AXA (ex AXA Oyak), Doğa, Generali, Mapfre, Quick, Sompo (ex Sompo Japan). **Held back:** Güneş Sigorta (merged into Türkiye Sigorta) and ERGO Sigorta. Set `confirmed` in src/data/brands.ts.
+- Confirm the Castrol Service Point status is still active.
+- Work photos (/calismalarimiz) show readable licence plates; blur them before production (KVKK).
