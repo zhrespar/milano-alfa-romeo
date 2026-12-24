@@ -26,7 +26,7 @@ const real = (name: string, alt: string, width: number, height: number, widths: 
 });
 
 export const images = {
-  hero: ai("hero-atolye", "Karanlık bir atölyede lift üzerinde duran kırmızı spor sedan", 864),
+  hero: ai("hero-alfa-romeo", "Karanlık bir atölyede duran kırmızı Alfa Romeo Giulia, ön çapraz görünüm", 864),
   classic: ai("yenilenmis-klasik", "Siyah stüdyoda yenilenmiş kırmızı klasik İtalyan coupe, yandan görünüm", 864),
   engine: ai("mekanik-motor", "Bakım sırasında yüksek performanslı bir motor bölmesi ve tork anahtarı"),
   paintBooth: ai("kaporta-boya-kabini", "Boya kabininde inceleme ışıkları altında yeni boyanmış kırmızı kapı paneli"),
