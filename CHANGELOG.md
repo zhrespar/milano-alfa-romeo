@@ -18,3 +18,4 @@ All notable changes are documented here. Format: [Keep a Changelog](https://keep
 - Contact form on /iletisim: Zod-validated Server Action, honeypot, KVKK consent, env-selected delivery (webhook); shows a clear failure message with the phone number when no provider is configured.
 - Footer redesigned on the TrairX footer pattern: brand, services, contact (phone, 7/24, address, e-mail), pages; centred legal strip with trademark note and TrairX credit.
 - Homepage hero now shows a red Alfa Romeo Giulia (AI-generated, illustrative) with a lighter overlay; README rewritten with screenshots.
+- Licence plates in the facade and work photos are anonymised in the image pipeline; QA screenshots recaptured.
