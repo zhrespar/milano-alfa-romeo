@@ -77,4 +77,4 @@ tests/e2e        Playwright
 ## Documentation
 Brief: [`docs/PROJECT_BRIEF.md`](docs/PROJECT_BRIEF.md) · Architecture: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) · Deployment: [`docs/deployment/DEPLOYMENT.md`](docs/deployment/DEPLOYMENT.md)
 
-Private repository — © TrairX Technology. Not for public distribution.
+© TrairX Technology. All rights reserved; no licence to reuse the code, content or images is granted.
