@@ -7,10 +7,10 @@ export function Hero() {
   return (
     <section aria-labelledby="hero-baslik" className="relative isolate flex min-h-svh items-end overflow-hidden bg-carbon">
       <div data-hero-media className="absolute inset-0 -z-20">
-        <Picture image={images.hero} sizes="100vw" priority className="block h-full" imgClassName="h-full w-full object-cover object-[70%_center]" />
+        <Picture image={images.hero} sizes="100vw" priority className="block h-full" imgClassName="h-full w-full object-cover object-[57%_center] md:object-[70%_center]" />
       </div>
       <div aria-hidden className="hero-glow -z-10 mix-blend-screen" />
-      <div aria-hidden className="absolute inset-0 -z-10 bg-[linear-gradient(to_top,var(--color-carbon)_5%,rgb(14_14_15/0.6)_45%,rgb(14_14_15/0.2)),linear-gradient(to_right,rgb(14_14_15/0.85),transparent_65%)]" />
+      <div aria-hidden className="absolute inset-0 -z-10 bg-[linear-gradient(to_top,var(--color-carbon)_5%,rgb(14_14_15/0.6)_45%,rgb(14_14_15/0.2)),linear-gradient(to_right,rgb(14_14_15/0.85),transparent_65%)] md:bg-[linear-gradient(to_top,var(--color-carbon)_4%,rgb(14_14_15/0.3)_40%,transparent_75%),linear-gradient(to_right,rgb(14_14_15/0.8),transparent_60%)]" />
 
       <div className="container-x pb-28 pt-36 md:pb-20">
         <p className="eyebrow mb-8 flex items-center gap-4 text-ash" data-reveal>

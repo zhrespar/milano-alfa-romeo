@@ -16,3 +16,5 @@ All notable changes are documented here. Format: [Keep a Changelog](https://keep
 - Motion: hero settle-zoom, scrubbed parallax, tile hover reveals, React view-transition route crossfade and tile→hero morph.
 - /markalar (16 serviced brands, anlaşmalı sigorta şirketleri, Castrol Service Point; CollectionPage + ItemList + FAQPage JSON-LD) and /calismalarimiz (real workshop photos; ImageGallery JSON-LD). Home brand marquee; real facade photo on /hakkimizda; brand FAQs on /sss.
 - Contact form on /iletisim: Zod-validated Server Action, honeypot, KVKK consent, env-selected delivery (webhook); shows a clear failure message with the phone number when no provider is configured.
+- Footer redesigned on the TrairX footer pattern: brand, services, contact (phone, 7/24, address, e-mail), pages; centred legal strip with trademark note and TrairX credit.
+- Homepage hero now shows a red Alfa Romeo Giulia (AI-generated, illustrative) with a lighter overlay; README rewritten with screenshots.
