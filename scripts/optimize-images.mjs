@@ -5,7 +5,7 @@ import sharp from "sharp";
 import { mkdir } from "node:fs/promises";
 
 const OUT = "public/images/optimized";
-const AI = ["hero-atolye", "mekanik-motor", "kaporta-boya-kabini", "ekspertiz-boya-olcum", "ekspertiz-obd", "lastik-otel",
+const AI = ["hero-alfa-romeo", "mekanik-motor", "kaporta-boya-kabini", "ekspertiz-boya-olcum", "ekspertiz-obd", "lastik-otel",
   "arac-teslim-anahtar", "yol-yardim-cekici", "oto-kuafor-pasta-cila", "yedek-parca", "yenilenmis-klasik"];
 
 const jobs = [

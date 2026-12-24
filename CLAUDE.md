@@ -2,7 +2,7 @@
 
 # Milano Alfa Romeo — Project Rules for Claude Code
 
-Developer: **TrairX Technology**. Client site: https://milanoalfaromeo.com. Repo: `milano-alfa-romeo` (PRIVATE — never make public).
+Developer: **TrairX Technology**. Client site: https://milanoalfaromeo.com. Repo: `milano-alfa-romeo` (PUBLIC by user decision, 2026-12-24 — never commit confidential material).
 Category: Premium Automotive Digital Experience. Core strategy: **SEO + GEO + AEO first**.
 
 ## Communication & language
